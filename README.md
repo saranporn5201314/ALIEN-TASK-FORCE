@@ -33,3 +33,17 @@ git push -u origin main
 ```
 
 Replace the placeholder URL with your repository's URL. This archive contains source, not user task data. The ChatGPT hosting manifest, Git metadata, dependencies and generated build are intentionally excluded. Uploading to GitHub does not itself deploy the web app; GitHub Pages hosting requires its own build/deployment configuration.
+
+เย้! สำเร็จแล้ววว 🎉👽
+
+ตอนนี้โปรเจกต์ **ALIEN-TASK-FORCE** ของยูอยู่บน GitHub เรียบร้อยแล้วครับ
+
+ครั้งต่อไปเมื่อยูแก้ไขโค้ดและต้องการอัปเดต Repository ก็ใช้เพียง 3 คำสั่งนี้
+
+```bash
+git add .
+git commit -m "Update project"
+git push
+```
+
+ไม่ต้องสร้าง Repository หรือตั้งค่า Remote ใหม่แล้วนะครับ 🛸
